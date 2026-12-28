@@ -4,9 +4,9 @@
  * @brief Main header file for Galactic Engine
  * @version 0.1
  * @date 2026-01-08
- * 
+ *
  * @copyright Copyright (c) 2026 Luke Houston
- * 
+ *
  * This file is part of Galactic Engine.  Galactic Engine is free software:
  * you can redistribute it and/or modify it under the terms of the GNU
  * Lesser General Public License as published by the Free Software Foundation,

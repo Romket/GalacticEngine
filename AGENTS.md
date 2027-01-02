@@ -37,6 +37,16 @@ Do not skip phases or combine planning and implementation.
 - Work on a dedicated task branch when possible.
 - Inspect the complete diff before declaring a task complete.
 
+## Commit convention
+
+This repository enforces its commit convention with commitlint.
+
+- Read the rules before committing: `npx commitlint --print-config json`
+- Validate a message before using it: `printf '%s' "<message>" | npx commitlint`
+  (exit 0 = valid)
+- If the commit-msg hook rejects a commit, fix the rules named in brackets
+  (e.g. `[subject-case]`) and retry. Never use `git commit --no-verify`.
+
 ## Code Quality
 
 - Follow the repository's established architecture and conventions.

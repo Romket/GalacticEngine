@@ -55,3 +55,6 @@ CMakeUserPresets.json
 
 # Mac
 .DS_Store
+
+# Local agent configuration
+AGENTS.local.md

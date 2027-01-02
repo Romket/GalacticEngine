@@ -58,3 +58,6 @@ CMakeUserPresets.json
 
 # Local agent configuration
 AGENTS.local.md
+
+# Commitlint
+node_modules
